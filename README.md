@@ -6,10 +6,10 @@
 
 Установочные файлы находятся в разделе **Releases** этого репозитория.
 
-| Платформа | Версия | Файл |
-| --- | --- | --- |
-| Windows x64 | 1.0.9 | `SecuraChat-1.0.9.exe` |
-| macOS, Apple Silicon | 1.0.11 | `SecuraChat-1.0.11-macos-arm64-fixed.zip` |
+| Платформа | Файл |
+| --- | --- |
+| Windows x64 | `SecuraChat-0.1.exe` |
+| macOS, Apple Silicon | `SecuraChat-0.1-macos-arm64.zip` |
 
 ## Исходники
 
