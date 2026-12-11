@@ -1,0 +1,48 @@
+# === Инструменты сборки (тяжёлые, скачиваются отдельно) ===
+tools/
+
+# === Результаты сборки ===
+securachat-app/target/
+securachat-app/selftest/*.class
+securachat-app/tooling/*.class
+securachat-app/tooling/logo.ico
+securachat-app/*.log
+securachat-app/shot-*.png
+securachat-app/app-screenshot.png
+
+# === Дистрибутивы (кладём в Releases / облако, не в git) ===
+installer/
+securachat-dist/
+*.zip
+
+# === Данные с ключами и перепиской (СЕКРЕТ, не коммитить!) ===
+**/securachat-data/
+**/.securachat/
+
+# === Прочее ===
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# превью генератора (создаётся заново)
+covers-preview/
+
+# === Android ===
+securachat-android/.gradle/
+securachat-android/build/
+securachat-android/app/build/
+securachat-android/local.properties
+*.apk
+securachat-android/*.log
+
+# эмулятор/скриншоты
+emu-*.png
+/*.apk
+
+# Локальные файлы для публикации
+uploadtogit/
+*.exe
+*.msi
+*.pkg
+*.dmg
